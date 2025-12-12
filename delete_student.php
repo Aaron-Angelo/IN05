@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/db.php'; $id=(int)($_GET['id']??0); $class=(int)($_GET['class']??0); if($id){ $mysqli->query("DELETE FROM students WHERE id={$id}"); } header("Location: students.php?class={$class}");
